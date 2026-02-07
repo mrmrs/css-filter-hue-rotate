@@ -12,14 +12,14 @@
 .hue-rotate8 { filter: hue-rotate(360deg); }
 
 @media screen and (min-width: 48em) {
-  .hue-rotate1-ns { filter: hue-rotate(45deg); }
-  .hue-rotate2-ns { filter: hue-rotate(90deg); }
-  .hue-rotate3-ns { filter: hue-rotate(135deg); }
-  .hue-rotate4-ns { filter: hue-rotate(180deg); }
-  .hue-rotate5-ns { filter: hue-rotate(225deg); }
-  .hue-rotate6-ns { filter: hue-rotate(270deg); }
-  .hue-rotate7-ns { filter: hue-rotate(315deg); }
-  .hue-rotate8-ns { filter: hue-rotate(360deg); }
+  .hue-rotate1-s { filter: hue-rotate(45deg); }
+  .hue-rotate2-s { filter: hue-rotate(90deg); }
+  .hue-rotate3-s { filter: hue-rotate(135deg); }
+  .hue-rotate4-s { filter: hue-rotate(180deg); }
+  .hue-rotate5-s { filter: hue-rotate(225deg); }
+  .hue-rotate6-s { filter: hue-rotate(270deg); }
+  .hue-rotate7-s { filter: hue-rotate(315deg); }
+  .hue-rotate8-s { filter: hue-rotate(360deg); }
 }
 
 @media screen and (min-width:48em) and (max-width: 64em) {
