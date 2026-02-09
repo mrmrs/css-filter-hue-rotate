@@ -11,7 +11,7 @@
 .hue-rotate7 { filter: hue-rotate(315deg); }
 .hue-rotate8 { filter: hue-rotate(360deg); }
 
-@media screen and (min-width: 48em) {
+@media screen and (min-width: 32em) {
   .hue-rotate1-s { filter: hue-rotate(45deg); }
   .hue-rotate2-s { filter: hue-rotate(90deg); }
   .hue-rotate3-s { filter: hue-rotate(135deg); }
@@ -22,7 +22,7 @@
   .hue-rotate8-s { filter: hue-rotate(360deg); }
 }
 
-@media screen and (min-width:48em) and (max-width: 64em) {
+@media screen and (min-width:48em) {
   .hue-rotate1-m { filter: hue-rotate(45deg); }
   .hue-rotate2-m { filter: hue-rotate(90deg); }
   .hue-rotate3-m { filter: hue-rotate(135deg); }
@@ -33,7 +33,7 @@
   .hue-rotate8-m { filter: hue-rotate(360deg); }
 }
 
-@media screen and (min-width: 64em) {
+@media screen and (min-width: 96em) {
   .hue-rotate1-l { filter: hue-rotate(45deg); }
   .hue-rotate2-l { filter: hue-rotate(90deg); }
   .hue-rotate3-l { filter: hue-rotate(135deg); }
